@@ -1,19 +1,31 @@
 [versions]
-agp = "8.10.0"
+agp = "8.10.1"
 blurview = "version-2.0.6"
+datastore = "1.1.7"
 datastorePreferences = "1.1.1"
-gradle = "8.10.0"
-hiltAndroidGradlePlugin = "2.51.1"
+gradle = "8.10.1"
+hiltAndroid = "2.38.1"
+hiltAndroidCompiler = "2.48.1"
+hiltAndroidGradlePlugin = "2.56.2"
+hiltNavigationCompose = "1.3.0"
 hiltVersion = "2.51.1"
 junit = "4.13.2"
 junitVersion = "1.2.1"
 espressoCore = "3.6.1"
 appcompat = "1.7.0"
+kotlinxCollectionsImmutable = "0.4.0"
+kotlinxCoroutinesAndroid = "1.10.1"
+kotlinxCoroutinesCore = "1.10.1"
+kotlinxSerializationJson = "2.2.0"
+lifecycleViewmodelCompose = "2.9.3"
 localeHelperAndroid = "1.5.1"
 material = "1.12.0"
 activity = "1.9.3"
 constraintlayout = "2.2.0"
+materialIconsExtended = "1.7.8"
 mpandroidChart = "v3.1.0"
+navigationComposeVersion = "2.4.0-alpha09"
+roomRuntime = "2.8.0"
 roundCornerprogressbar = "2.2.1"
 okhttp = "4.12.0"
 openMeteo = "1.14.1"
@@ -24,9 +36,36 @@ fragment = "1.8.5"
 lombok = "1.18.30"
 wire = "5.0.0"
 preference = "1.2.1"
+kotlin = "2.2.0"
+coreKtx = "1.17.0"
+constraintlayoutCompose = "1.1.0"
+activityCompose = "1.9.3"
+composeBom = "2024.12.01"
+navigationCompose = "2.8.5"
 
 
 [libraries]
+androidx-constraintlayout-compose = { module = "androidx.constraintlayout:constraintlayout-compose", version.ref = "constraintlayoutCompose" }
+androidx-datastore = { module = "androidx.datastore:datastore", version.ref = "datastore" }
+androidx-hilt-compiler = { module = "androidx.hilt:hilt-compiler", version.ref = "hiltNavigationCompose" }
+androidx-hilt-lifecycle-viewmodel = { module = "androidx.hilt:hilt-lifecycle-viewmodel", version.ref = "hiltNavigationCompose" }
+androidx-hilt-navigation-compose = { module = "androidx.hilt:hilt-navigation-compose", version.ref = "hiltNavigationCompose" }
+androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycleViewmodelCompose" }
+androidx-material = { module = "androidx.compose.material:material", version.ref = "material" }
+androidx-material-icons-extended = { module = "androidx.compose.material:material-icons-extended", version.ref = "materialIconsExtended" }
+androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navigationCompose" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "roomRuntime" }
+androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "roomRuntime" }
+androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "roomRuntime" }
+androidx-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
 blurview = { module = "com.github.Dimezis:BlurView", version.ref = "blurview" }
 datastore-core = { module = "androidx.datastore:datastore-core", version.ref = "datastorePreferences" }
 datastore-rxjava3 = { module = "androidx.datastore:datastore-rxjava3", version.ref = "datastorePreferences" }
@@ -39,6 +78,10 @@ junit = { group = "junit", name = "junit", version.ref = "junit" }
 ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
 espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
 appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+kotlinx-collections-immutable = { module = "org.jetbrains.kotlinx:kotlinx-collections-immutable", version.ref = "kotlinxCollectionsImmutable" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinxCoroutinesAndroid" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutinesCore" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
 locale-helper-android = { module = "com.zeugmasolutions.localehelper:locale-helper-android", version.ref = "localeHelperAndroid" }
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
@@ -53,9 +96,12 @@ swiperefreshlayout = { group = "androidx.swiperefreshlayout", name = "swiperefre
 fragment = { group = "androidx.fragment", name = "fragment", version.ref = "fragment" }
 lombok = { group = "org.projectlombok", name = "lombok", version.ref = "lombok" }
 preference = { group = "androidx.preference", name = "preference", version.ref = "preference" }
+core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 
 
 [plugins]
 androidApplication = { id = "com.android.application", version.ref = "agp" }
 wire = { id = "com.squareup.wire", version.ref = "wire" }
 hilt = { id = "com.google.dagger.hilt.android", version.ref = "hiltVersion" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
